@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-02T10:00:00+05:30",
+  "author": {
+    "name": "BudgetPicks",
+    "bio": "I test useful things under ₹999 so you do not have to.",
+    "photo": ""
+  },
+  "disclosure": "As an Amazon Associate, this app earns from qualifying purchases.",
+  "affiliateTag": "",
+  "categories": [
+    {
+      "id": "desk",
+      "name": "Desk & Study",
+      "icon": "desk"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "icon": "kitchen"
+    },
+    {
+      "id": "travel",
+      "name": "Travel & Commute",
+      "icon": "bag"
+    },
+    {
+      "id": "gifts",
+      "name": "Small Gifts",
+      "icon": "gift"
+    },
+    {
+      "id": "tech",
+      "name": "Tech Accessories",
+      "icon": "cable"
+    },
+    {
+      "id": "home",
+      "name": "Home & Cleaning",
+      "icon": "home"
+    },
+    {
+      "id": "health",
+      "name": "Health & Grooming",
+      "icon": "heart"
+    }
+  ],
+  "tiers": [
+    {
+      "id": "t299",
+      "name": "Under ₹299",
+      "minPrice": 0,
+      "maxPrice": 299,
+      "tagline": "Small things that punch above their price"
+    },
+    {
+      "id": "t999",
+      "name": "Under ₹999",
+      "minPrice": 300,
+      "maxPrice": 999,
+      "tagline": "One step up, still sensible"
+    }
+  ],
+  "picks": [
+    {
+      "id": "p-0001",
+      "slug": "silicone-cable-clips",
+      "title": "Adhesive cable clips for a tidier desk",
+      "category": "desk",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 149,
+      "priceCheckedOn": "2026-12-01",
+      "authorRating": 4.5,
+      "verdict": "Worth it",
+      "summary": "Six small clips keep charging cables on the desk edge instead of behind it.",
+      "body": "Cables that slide off the desk every evening are a small, daily annoyance. A pack of adhesive clips fixes that for very little money, and it takes about five minutes.\n\nStick the clips along the back edge of the desk, press each one for thirty seconds, and wait an hour before you load them. Each clip holds one cable, so your phone charger, laptop cable and earphones stay where your hand expects them.\n\nThe adhesive matters more than the clip. Wipe the surface with a dry cloth first; dust is the main reason they fall off. On a painted wall they hold well, on rough wood less so.\n\n**Who should skip it:** anyone with thick braided cables, which do not fit the small slots, and anyone who rents and cannot leave marks on furniture.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Fixes a daily annoyance",
+        "No tools needed",
+        "Works on most desks"
+      ],
+      "cons": [
+        "Small slots may not fit thick cables"
+      ],
+      "bestFor": [
+        "Students",
+        "WFH desks"
+      ],
+      "skipIf": [
+        "You have thick braided cables"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "featured": true
+    },
+    {
+      "id": "p-0002",
+      "slug": "steel-water-bottle",
+      "title": "A plain steel water bottle for the commute",
+      "category": "travel",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 249,
+      "priceCheckedOn": "2026-12-01",
+      "authorRating": 4,
+      "verdict": "Worth it",
+      "summary": "A steel bottle survives daily drops, washes clean and never tastes of plastic.",
+      "body": "A plain stainless steel bottle is the one thing in this list you will use every single day. It goes in the bag, it gets dropped, it gets rinsed out at night, and it keeps going for years.\n\nLook for food-grade steel stated on the listing, a wide mouth so a brush fits, and a cap with a silicone ring. Around 750 ml is the useful size: enough for a commute, small enough for a side pocket.\n\nIt is not insulated, so cold water warms up by afternoon. If you need cold water all day, that is a different and pricier bottle.\n\n**Who should skip it:** people who want cold water at 4 pm, and anyone who already owns a bottle they like. Do not replace something that works.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Tough enough for daily drops",
+        "Easy to clean",
+        "No plastic taste"
+      ],
+      "cons": [
+        "Not insulated",
+        "Dents if dropped hard"
+      ],
+      "bestFor": [
+        "Daily commuters",
+        "Hostel rooms"
+      ],
+      "skipIf": [
+        "You need cold water all day"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "featured": true
+    },
+    {
+      "id": "p-0003",
+      "slug": "microfibre-cloths",
+      "title": "Microfibre cloths that replace paper towels",
+      "category": "home",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 179,
+      "priceCheckedOn": "2026-11-30",
+      "authorRating": 4,
+      "verdict": "Decent",
+      "summary": "One pack of microfibre cloths covers the kitchen counter, a phone screen and the bike seat.",
+      "body": "Paper towels disappear fast in a shared flat. A multi-pack of microfibre cloths replaces most of them, and the cloths go in the wash with everything else.\n\nUse one colour for the kitchen, one for the bathroom and one for screens, so nothing gets mixed up. Dry, they lift dust from a laptop screen without scratching it. Damp, they clean a glass table or a two-wheeler seat in one pass.\n\nThe thin, very light cloths wear out within a few months. A slightly heavier cloth lasts much longer, so check the stated weight if the listing gives it.\n\nDo not use fabric softener when you wash them; it coats the fibres and they stop picking up dust.\n\n**Who should skip it:** anyone who already has a set that still works. They last a long time, so there is no need for more.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Reusable for months",
+        "Good on glass and screens"
+      ],
+      "cons": [
+        "Thin ones wear out quickly"
+      ],
+      "bestFor": [
+        "Shared flats",
+        "Two-wheeler owners"
+      ],
+      "skipIf": [
+        "You already have a good set"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "featured": false
+    },
+    {
+      "id": "p-0004",
+      "slug": "silicone-spatula",
+      "title": "One silicone spatula for a small kitchen",
+      "category": "kitchen",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 129,
+      "priceCheckedOn": "2026-11-29",
+      "authorRating": 3.5,
+      "verdict": "Only if...",
+      "summary": "A single silicone spatula protects non-stick pans and handles almost every everyday stir and flip.",
+      "body": "If most of your cooking happens on a non-stick pan, metal spoons are slowly ruining it. One heat-resistant silicone spatula solves that, and it is the only tool you will reach for most days.\n\nIt scrapes the last of the dal from the pan, flips a dosa if you are patient, and folds an omelette without tearing it. It washes clean in seconds and does not hold on to turmeric stains as badly as wood.\n\nCheck two things on the listing: a stated heat limit of at least 200 degrees, and a one-piece design, because handles that join the head with glue tend to come apart.\n\n**Who should skip it:** anyone who cooks mainly in iron or steel. On those pans a steel spatula works better and lasts longer, so this pick is only worth it for non-stick.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Safe on non-stick",
+        "Easy to wash"
+      ],
+      "cons": [
+        "Little use on steel or iron pans"
+      ],
+      "bestFor": [
+        "Non-stick cookware"
+      ],
+      "skipIf": [
+        "You cook in iron or steel"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "featured": false
+    },
+    {
+      "id": "p-0005",
+      "slug": "braided-usb-c-cable",
+      "title": "A braided USB-C cable from a known brand",
+      "category": "tech",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 279,
+      "priceCheckedOn": "2026-11-28",
+      "authorRating": 4.5,
+      "verdict": "Worth it",
+      "summary": "A known-brand braided USB-C cable states its wattage and outlasts three no-name ones.",
+      "body": "The most common thing people regret buying is a no-name charging cable. It works for a few weeks, then charges slowly, then stops. Spending a little more on a cable from a brand that states its specs fixes that.\n\nLook for three things on the listing: the wattage it supports, the data speed, and a warranty period. A braided jacket helps at the stress points near the plug, which is where cables usually fail.\n\nOne metre is the right length for a bag; two metres helps if your socket is far from the bed. Buy the length you need rather than the longest one.\n\n**Who should skip it:** anyone whose phone came with a good cable that still works. Keep using it. This pick is for replacing a cable that has already failed.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Stated wattage and data speed",
+        "Braided jacket",
+        "Usually has a warranty"
+      ],
+      "cons": [
+        "Costs more than no-name cables"
+      ],
+      "bestFor": [
+        "Phones",
+        "Students"
+      ],
+      "skipIf": [
+        "Your charger came with a good cable"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "featured": true
+    },
+    {
+      "id": "p-0006",
+      "slug": "pocket-notebook-set",
+      "title": "Pocket notebooks as a small, useful gift",
+      "category": "gifts",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 229,
+      "priceCheckedOn": "2026-11-27",
+      "authorRating": 4,
+      "verdict": "Decent",
+      "summary": "Pocket notebooks make a safe Secret Santa gift that people actually carry and use.",
+      "body": "Small gifts are hard because most of them end up in a drawer. A set of pocket notebooks is one of the few that people actually use: for lists, phone numbers, notes in a meeting or a quick sketch.\n\nPick plain or dotted pages over lined ones; they suit more uses. A soft cover bends with a back pocket, a hard cover survives a bag. Three in a set means the person can give one away, which is part of the charm.\n\nAdd a decent pen and it looks like more thought went into it than the price suggests.\n\nIt is not a very personal gift, and that is the point: it works for a colleague you do not know well.\n\n**Who should skip it:** anyone buying for a person who never writes by hand. For them, pick something from the desk or kitchen sections instead.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Useful every day",
+        "Easy to wrap"
+      ],
+      "cons": [
+        "Not very personal"
+      ],
+      "bestFor": [
+        "Secret Santa",
+        "Return gifts"
+      ],
+      "skipIf": [
+        "The person never writes by hand"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "featured": false
+    },
+    {
+      "id": "p-0031",
+      "slug": "foldable-laptop-stand",
+      "title": "A foldable laptop stand for better posture",
+      "category": "desk",
+      "tier": "t999",
+      "priceBand": "500to749",
+      "indicativePrice": 649,
+      "priceCheckedOn": "2026-12-01",
+      "authorRating": 4.5,
+      "verdict": "Worth it",
+      "summary": "A foldable stand lifts the laptop screen to eye level and packs flat into a bag.",
+      "body": "Working on a laptop at a table means looking down for hours. A foldable stand raises the screen to eye level, and your neck notices the difference within a week.\n\nAluminium stands with several height steps are the ones worth buying. Plastic ones flex when you type. Check that it folds flat, so it fits in the laptop sleeve, and that it has rubber pads so the laptop does not slide.\n\nThere is a catch: once the screen is raised, typing on the laptop's own keyboard is awkward. You need a separate keyboard, and ideally a mouse. If you already have them, this is the best upgrade under ₹999.\n\nRaising the laptop also helps it stay cooler, because air can move underneath.\n\n**Who should skip it:** anyone without an external keyboard, or anyone who only uses the laptop for an hour a day.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Better posture",
+        "Folds flat",
+        "Helps laptop cooling"
+      ],
+      "cons": [
+        "Needs a separate keyboard"
+      ],
+      "bestFor": [
+        "WFH desks",
+        "Students"
+      ],
+      "skipIf": [
+        "You do not own an external keyboard"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "featured": true
+    },
+    {
+      "id": "p-0032",
+      "slug": "small-electric-kettle",
+      "title": "A small electric kettle for a hostel or PG",
+      "category": "kitchen",
+      "tier": "t999",
+      "priceBand": "750to999",
+      "indicativePrice": 899,
+      "priceCheckedOn": "2026-11-30",
+      "authorRating": 4,
+      "verdict": "Worth it",
+      "summary": "A small electric kettle makes tea, instant noodles and hot water in a room with no stove.",
+      "body": "In a hostel or PG without a kitchen, a small electric kettle covers more than you would expect: tea, coffee, instant noodles, oats and hot water for a cold morning.\n\nA one-litre steel kettle is the right size for one or two people. Check for automatic shut-off and boil-dry protection on the listing; both matter in a shared room where you might step out.\n\nLook for a safety certification mark in the listing photos or description. For anything that heats water, this is not optional.\n\nDescale it once a month with a little vinegar and water if your area has hard water, and it will last for years.\n\n**Who should skip it:** anyone whose hostel bans appliances in rooms. Ask first; a confiscated kettle is money lost. Skip it too if you already have a shared kitchen nearby.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Fast",
+        "Auto shut-off",
+        "Small footprint"
+      ],
+      "cons": [
+        "Some hostels do not allow them"
+      ],
+      "bestFor": [
+        "Hostel rooms",
+        "PG"
+      ],
+      "skipIf": [
+        "Your hostel bans appliances"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "featured": true
+    },
+    {
+      "id": "p-0033",
+      "slug": "fabric-storage-organiser",
+      "title": "Fabric organisers for a small wardrobe",
+      "category": "home",
+      "tier": "t999",
+      "priceBand": "300to499",
+      "indicativePrice": 449,
+      "priceCheckedOn": "2026-11-28",
+      "authorRating": 3.5,
+      "verdict": "Decent",
+      "summary": "Fabric organisers turn one shared cupboard into neat shelves you can actually find things in.",
+      "body": "A shared wardrobe in a small room fills up fast and gets messy faster. A set of fabric organisers gives every type of thing its own box, so you can find a T-shirt without unfolding the whole shelf.\n\nMeasure the shelf depth before buying. Most sets assume deep shelves, and a box that sticks out stops the door from closing.\n\nBoxes with a stiff board in the base keep their shape. Fully soft ones sag when overfilled, so do not pack them to the top. Labels on the front help if two people share the cupboard.\n\nWhen you move, they fold flat and go in a suitcase, which makes them better value than a plastic drawer unit.\n\n**Who should skip it:** anyone with shallow shelves, or a cupboard that is already tidy. Buy them to fix a problem, not to add one more thing.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Fold flat when you move",
+        "Makes shared space easier"
+      ],
+      "cons": [
+        "Soft sides sag when overfilled"
+      ],
+      "bestFor": [
+        "Shared rooms",
+        "Small wardrobes"
+      ],
+      "skipIf": [
+        "Your shelves are shallow"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "featured": false
+    },
+    {
+      "id": "p-0034",
+      "slug": "digital-thermometer",
+      "title": "A basic digital thermometer for the first-aid box",
+      "category": "health",
+      "tier": "t999",
+      "priceBand": "300to499",
+      "indicativePrice": 349,
+      "priceCheckedOn": "2026-11-26",
+      "authorRating": 4,
+      "verdict": "Only if...",
+      "summary": "A basic digital thermometer in the first-aid box answers the fever question in one minute.",
+      "body": "Every room needs a thermometer, and most people only remember that at midnight with a fever. A basic digital one is enough; you do not need an infrared model for home use.\n\nLook for a clear display, a beep when the reading is done, and a memory of the last reading. A flexible tip is more comfortable. Keep a spare battery in the first-aid box, because the small button cells can be hard to find at night.\n\nWipe the tip with a little alcohol before and after use, especially in a shared flat.\n\nThis is an Only if pick for a simple reason: if you already own one that works, you do not need another. If you do not, it is the first thing to buy for a new room.\n\n**Who should skip it:** anyone who already owns a working thermometer.\n\n_Placeholder text: replace before launch._",
+      "pros": [
+        "Peace of mind for little money",
+        "Quick reading"
+      ],
+      "cons": [
+        "Batteries can be hard to find"
+      ],
+      "bestFor": [
+        "First job",
+        "Hostel rooms"
+      ],
+      "skipIf": [
+        "You already own one"
+      ],
+      "images": [],
+      "amazonUrl": "",
+      "affiliateTag": "",
+      "publishedAt": "2026-11-26",
+      "updatedAt": "2026-11-26",
+      "featured": false
+    }
+  ],
+  "guides": [
+    {
+      "id": "g-0001",
+      "slug": "hostel-essentials",
+      "title": "Hostel room essentials under ₹299",
+      "intro": "Moving into a hostel or PG? These are the small things that make the first month easier, each under ₹299.\n\n_Placeholder text. Replace before launch._",
+      "tier": "t299",
+      "cover": "",
+      "pickIds": [
+        "p-0001",
+        "p-0002",
+        "p-0003",
+        "p-0004"
+      ],
+      "pickNotes": {
+        "p-0002": "The one thing you will use every single day.",
+        "p-0003": "For the shared bathroom and your phone screen."
+      },
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "g-0002",
+      "slug": "monsoon-commute-kit",
+      "title": "Monsoon commute kit",
+      "intro": "Small things that keep a rainy commute from ruining your day.\n\n_Placeholder text. Replace before launch._",
+      "tier": "t299",
+      "cover": "",
+      "pickIds": [
+        "p-0002",
+        "p-0005",
+        "p-0003"
+      ],
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "g-0003",
+      "slug": "desk-upgrades-wfh",
+      "title": "Desk upgrades for WFH",
+      "intro": "A better work-from-home desk, one small purchase at a time. Mixes both tiers.\n\n_Placeholder text. Replace before launch._",
+      "tier": "both",
+      "cover": "",
+      "pickIds": [
+        "p-0031",
+        "p-0001",
+        "p-0005",
+        "p-0033"
+      ],
+      "publishedAt": "2026-12-01"
+    }
+  ],
+  "skipList": [
+    {
+      "id": "s-0001",
+      "title": "₹199 'fast charging' cables from unknown brands",
+      "category": "tech",
+      "tier": "t299",
+      "reason": "Cables with no stated wattage, no brand and no warranty are the most common regret in this price range. Many charge slowly or stop working within weeks. Spend a little more on a cable from a brand that lists its specs.\n\n_Placeholder text. Replace before launch._",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "s-0002",
+      "title": "Plastic bottles that do not name the material",
+      "category": "travel",
+      "tier": "t299",
+      "reason": "If a listing does not say what the plastic is, skip it. A plain steel bottle costs about the same and lasts years.\n\n_Placeholder text. Replace before launch._",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "s-0003",
+      "title": "Very cheap wired earphones with no brand",
+      "category": "tech",
+      "tier": "t299",
+      "reason": "Sound quality is poor and the cable usually fails at the jack. Save up for a known brand's basic model instead.\n\n_Placeholder text. Replace before launch._",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "s-0004",
+      "title": "Multi-tool kitchen gadgets that do ten jobs",
+      "category": "kitchen",
+      "tier": "t299",
+      "reason": "Gadgets that promise to slice, peel, grate and open bottles tend to do every job badly. One good knife and a peeler are better buys.\n\n_Placeholder text. Replace before launch._",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "s-0005",
+      "title": "Power banks under ₹999 that claim huge capacity",
+      "category": "tech",
+      "tier": "t999",
+      "reason": "A very large mAh figure at a very low price is a warning sign. Real capacity is often far lower than claimed. Pick a smaller power bank from a known brand.\n\n_Placeholder text. Replace before launch._",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "s-0006",
+      "title": "Appliances with no safety certification on the listing",
+      "category": "kitchen",
+      "tier": "t999",
+      "reason": "For anything that heats water or plugs into the wall, check that the listing shows a recognised safety certification. If it does not, skip it, however good the price.\n\n_Placeholder text. Replace before launch._",
+      "publishedAt": "2026-11-28"
+    }
+  ],
+  "dailyPicks": {
+    "date": "2026-12-02",
+    "t299": {
+      "pickId": "p-0001",
+      "note": "A five-minute fix for the cable mess behind your desk."
+    },
+    "t999": {
+      "pickId": "p-0031",
+      "note": "Your neck will thank you by Friday."
+    }
+  }
+}
