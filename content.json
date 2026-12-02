@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-03T02:05:57+05:30",
+  "version": 5,
+  "updatedAt": "2026-12-03T02:29:34+05:30",
   "author": {
     "name": "BudgetPicks",
     "bio": "Useful things under ₹299 and ₹999, chosen by hand, with honest notes on who should skip them.",
@@ -322,7 +322,7 @@
       "priceCheckedOn": "2026-12-03",
       "authorRating": 0.0,
       "verdict": "Worth it",
-      "summary": "Four 180-page spiral notebooks cover a semester of lectures for about sixty rupees each.",
+      "summary": "Four 180-page spiral notebooks cover a whole semester of lectures in a single order.",
       "body": "Most students buy notebooks one at a time from the shop near college and pay more each time. A pack of four from a brand you already know covers a semester in one order.\n\nEach Classmate Pulse notebook has 180 single-line pages, a spiral binding and a soft cover, at 24 by 18 cm. The spiral matters: the notebook folds flat on a small lecture desk and opens fully, so you can write on both sides without fighting the spine. Classmate says the paper is elemental chlorine free.\n\nThe size is the common college size, so it fits a backpack sleeve and does not feel cramped for diagrams. One notebook per subject is the simple system.\n\nCover designs change with stock, so do not count on a particular pattern.\n\n**Who should skip it:** anyone who writes with a fountain pen, which may show through the pages, and anyone who has moved to taking notes on a tablet.",
       "pros": [
         "Spiral folds flat",
@@ -464,7 +464,7 @@
       "priceCheckedOn": "2026-12-03",
       "authorRating": 0.0,
       "verdict": "Worth it",
-      "summary": "Two Philips 9W LED bulbs make a dim rented room brighter for under ₹150.",
+      "summary": "Two Philips 9W LED bulbs make a dim rented room bright enough to study in.",
       "body": "Rented rooms often come with one tired bulb that makes the whole room feel dim. Replacing it is the smallest change that makes a room feel better, and this pack gives you two.\n\nThese are Philips 9W LED bulbs in cool day white with the common B22 push-and-twist base, which most Indian ceiling and wall holders use. Philips lists a one-year warranty and a rated life of 10,000 hours, which is years of normal evening use. A 9W LED replaces an old 15W CFL and uses less power.\n\nCool day white is bright and good for study. If you want a warmer, yellow light for a bedroom, Philips sells the same bulb in warm white.\n\nCheck the old bulb's base before you order. Some newer fittings use a screw base, and a B22 bulb will not fit.\n\n**Who should skip it:** rooms with screw-type holders, and anyone whose landlord already fitted LED bulbs.",
       "pros": [
         "Common B22 base",
@@ -1150,7 +1150,12 @@
       "publishedAt": "2026-12-03",
       "pickNotes": {
         "p-0012": "Swap the dim bulb on day one.",
-        "p-0019": "The first power cut always comes in the first week."
+        "p-0002": "Fill it before you leave for class.",
+        "p-0003": "One for the table, one for the bathroom, one for screens.",
+        "p-0018": "Fairy lights and a calendar, no holes in the wall.",
+        "p-0019": "The first power cut always comes in the first week.",
+        "p-0020": "Buy it before anyone gets a fever.",
+        "p-0016": "The grooming thing nobody remembers to pack."
       }
     },
     {
@@ -1170,7 +1175,12 @@
       ],
       "publishedAt": "2026-12-03",
       "pickNotes": {
-        "p-0007": "Do this first if the table is shared."
+        "p-0001": "Get the charger cable off the floor.",
+        "p-0007": "Do this first if the table is shared.",
+        "p-0010": "Phone at eye level for online classes.",
+        "p-0008": "One notebook per subject.",
+        "p-0009": "Spare cartridges see you through exams.",
+        "p-0005": "Long enough to reach from socket to desk."
       }
     },
     {
@@ -1189,7 +1199,11 @@
       ],
       "publishedAt": "2026-12-03",
       "pickNotes": {
-        "p-0004": "Only if your pan is non-stick."
+        "p-0013": "The one knife you will use every day.",
+        "p-0004": "Only if your pan is non-stick.",
+        "p-0014": "Lunch for work or college without plastic.",
+        "p-0015": "Dal and snacks, sealed and easy to see.",
+        "p-0003": "Wipe the counter without paper towels."
       }
     },
     {
@@ -1208,7 +1222,11 @@
       ],
       "publishedAt": "2026-12-03",
       "pickNotes": {
-        "p-0031": "Start here if your neck hurts by evening."
+        "p-0031": "Start here if your neck hurts by evening.",
+        "p-0034": "Faster than the touchpad for real work.",
+        "p-0037": "Light your desk, not the whole room.",
+        "p-0038": "Enough safe sockets for the whole desk.",
+        "p-0036": "For calls that last longer than the battery."
       }
     }
   ],
