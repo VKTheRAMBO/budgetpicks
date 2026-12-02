@@ -1,13 +1,13 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-02T10:00:00+05:30",
+  "version": 3,
+  "updatedAt": "2026-12-03T02:05:57+05:30",
   "author": {
     "name": "BudgetPicks",
-    "bio": "I test useful things under ₹999 so you do not have to.",
+    "bio": "Useful things under ₹299 and ₹999, chosen by hand, with honest notes on who should skip them.",
     "photo": ""
   },
   "disclosure": "As an Amazon Associate, this app earns from qualifying purchases.",
-  "affiliateTag": "",
+  "affiliateTag": "worldlampapps-21",
   "categories": [
     {
       "id": "desk",
@@ -64,60 +64,61 @@
   "picks": [
     {
       "id": "p-0001",
-      "slug": "silicone-cable-clips",
+      "slug": "adhesive-cable-clips-for-a-tidier-desk",
       "title": "Adhesive cable clips for a tidier desk",
       "category": "desk",
       "tier": "t299",
       "priceBand": "under200",
-      "indicativePrice": 149,
-      "priceCheckedOn": "2026-12-01",
-      "authorRating": 4.5,
+      "indicativePrice": 179,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
       "verdict": "Worth it",
-      "summary": "Six small clips keep charging cables on the desk edge instead of behind it.",
-      "body": "Cables that slide off the desk every evening are a small, daily annoyance. A pack of adhesive clips fixes that for very little money, and it takes about five minutes.\n\nStick the clips along the back edge of the desk, press each one for thirty seconds, and wait an hour before you load them. Each clip holds one cable, so your phone charger, laptop cable and earphones stay where your hand expects them.\n\nThe adhesive matters more than the clip. Wipe the surface with a dry cloth first; dust is the main reason they fall off. On a painted wall they hold well, on rough wood less so.\n\n**Who should skip it:** anyone with thick braided cables, which do not fit the small slots, and anyone who rents and cannot leave marks on furniture.\n\n_Placeholder text: replace before launch._",
+      "summary": "Sixteen clear clips keep charging cables on the desk edge instead of on the floor.",
+      "body": "Cables that slide off the back of the desk every evening are a small, daily annoyance. This pack of sixteen clear clips fixes that for very little money.\n\nEach clip is about 4 cm long and sticks on with 3M foam tape, so there is no drilling. The listing asks you to clean and dry the surface and press each clip for thirty seconds. Give it a few hours before you hang a heavy cable on it. Dust is the usual reason clips like these fall off, so wipe first.\n\nSixteen is more than one desk needs. Use the rest behind the TV, along the bed frame for a phone charger, or on the side of a shelf for earphones. Because the clips are clear, they disappear on most surfaces.\n\n**Who should skip it:** anyone with thick braided laptop cables, which may not fit the slots, and anyone renting who cannot risk tape marks on furniture.",
       "pros": [
-        "Fixes a daily annoyance",
-        "No tools needed",
-        "Works on most desks"
+        "No drilling needed",
+        "Sixteen clips in one pack",
+        "Clear, so they blend in"
       ],
       "cons": [
-        "Small slots may not fit thick cables"
+        "Thick cables may not fit",
+        "Tape can mark some surfaces"
       ],
       "bestFor": [
         "Students",
-        "WFH desks"
+        "Work-from-home desks"
       ],
       "skipIf": [
-        "You have thick braided cables"
+        "Your cables are thick and braided"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B0D2LNZBLS",
       "affiliateTag": "",
-      "publishedAt": "2026-12-02",
-      "updatedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": true
     },
     {
       "id": "p-0002",
-      "slug": "steel-water-bottle",
+      "slug": "a-plain-steel-water-bottle-for-the-commute",
       "title": "A plain steel water bottle for the commute",
       "category": "travel",
       "tier": "t299",
       "priceBand": "200to299",
       "indicativePrice": 249,
-      "priceCheckedOn": "2026-12-01",
-      "authorRating": 4,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
       "verdict": "Worth it",
-      "summary": "A steel bottle survives daily drops, washes clean and never tastes of plastic.",
-      "body": "A plain stainless steel bottle is the one thing in this list you will use every single day. It goes in the bag, it gets dropped, it gets rinsed out at night, and it keeps going for years.\n\nLook for food-grade steel stated on the listing, a wide mouth so a brush fits, and a cap with a silicone ring. Around 750 ml is the useful size: enough for a commute, small enough for a side pocket.\n\nIt is not insulated, so cold water warms up by afternoon. If you need cold water all day, that is a different and pricier bottle.\n\n**Who should skip it:** people who want cold water at 4 pm, and anyone who already owns a bottle they like. Do not replace something that works.\n\n_Placeholder text: replace before launch._",
+      "summary": "A one-litre steel bottle that survives daily drops, washes clean and never tastes of plastic.",
+      "body": "A plain stainless steel bottle is the thing on this list you are most likely to use every single day. It goes in the bag, gets dropped, gets rinsed at night and keeps going.\n\nThe Cello H2O holds a full litre, which covers a long commute or a morning of classes without a refill. The listing states ISI-certified, food-grade stainless steel and a leak-proof cap. It is single-walled, which keeps it light, and it is safe in the fridge, so you can start the day with cold water.\n\nSingle-walled also means it is not insulated. Cold water will be at room temperature by afternoon, and the outside sweats when the water is very cold. If you want water that stays cold all day, look at the insulated bottle in the Under ₹999 section instead.\n\nWash the cap separately once a week, because that is where smells start.\n\n**Who should skip it:** people who need cold water at 4 pm, and anyone who already owns a bottle they like. Do not replace something that works.",
       "pros": [
-        "Tough enough for daily drops",
-        "Easy to clean",
-        "No plastic taste"
+        "One litre covers a long day",
+        "Light single-wall steel",
+        "Fridge safe"
       ],
       "cons": [
         "Not insulated",
-        "Dents if dropped hard"
+        "Outside sweats when cold"
       ],
       "bestFor": [
         "Daily commuters",
@@ -127,284 +128,1005 @@
         "You need cold water all day"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B07F5SL8HR",
       "affiliateTag": "",
-      "publishedAt": "2026-12-01",
-      "updatedAt": "2026-12-01",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": true
     },
     {
       "id": "p-0003",
-      "slug": "microfibre-cloths",
-      "title": "Microfibre cloths that replace paper towels",
+      "slug": "thick-microfibre-cloths-that-replace-paper-towels",
+      "title": "Thick microfibre cloths that replace paper towels",
       "category": "home",
       "tier": "t299",
-      "priceBand": "under200",
-      "indicativePrice": 179,
-      "priceCheckedOn": "2026-11-30",
-      "authorRating": 4,
-      "verdict": "Decent",
-      "summary": "One pack of microfibre cloths covers the kitchen counter, a phone screen and the bike seat.",
-      "body": "Paper towels disappear fast in a shared flat. A multi-pack of microfibre cloths replaces most of them, and the cloths go in the wash with everything else.\n\nUse one colour for the kitchen, one for the bathroom and one for screens, so nothing gets mixed up. Dry, they lift dust from a laptop screen without scratching it. Damp, they clean a glass table or a two-wheeler seat in one pass.\n\nThe thin, very light cloths wear out within a few months. A slightly heavier cloth lasts much longer, so check the stated weight if the listing gives it.\n\nDo not use fabric softener when you wash them; it coats the fibres and they stop picking up dust.\n\n**Who should skip it:** anyone who already has a set that still works. They last a long time, so there is no need for more.\n\n_Placeholder text: replace before launch._",
+      "priceBand": "200to299",
+      "indicativePrice": 259,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "Four thick 40 cm cloths handle the kitchen counter, a laptop screen and the bike seat.",
+      "body": "Paper towels disappear fast in a shared flat. A pack of good microfibre cloths replaces most of them, and the cloths go in the wash with everything else.\n\nThese are 40 by 40 cm and 340 GSM, which is thicker than the thin cloths sold in packs of twenty. Thickness is what lets a cloth soak up a spill in one pass instead of pushing it around. The corners are rounded and stitched, which the brand says stops the edges unravelling after washes.\n\nGive each cloth one job so nothing gets mixed up: one for the kitchen, one for the bathroom, one dry cloth for screens and glasses, and one for the bike or scooter. Dry, microfibre lifts dust off a screen without scratching. Damp, it cleans glass without streaks.\n\nWash them without fabric softener, which coats the fibres and stops them absorbing.\n\n**Who should skip it:** anyone who already has a drawer of old cotton cloths that still work. Use those first.",
       "pros": [
-        "Reusable for months",
-        "Good on glass and screens"
+        "Thick enough to absorb a spill in one pass",
+        "Stitched rounded edges",
+        "Machine washable"
       ],
       "cons": [
-        "Thin ones wear out quickly"
+        "All four are the same colour",
+        "Fabric softener ruins them"
       ],
       "bestFor": [
         "Shared flats",
-        "Two-wheeler owners"
+        "Bike and scooter owners"
       ],
       "skipIf": [
-        "You already have a good set"
+        "You already have enough cleaning cloths"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B077BFH786",
       "affiliateTag": "",
-      "publishedAt": "2026-11-30",
-      "updatedAt": "2026-11-30",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": false
     },
     {
       "id": "p-0004",
-      "slug": "silicone-spatula",
-      "title": "One silicone spatula for a small kitchen",
+      "slug": "one-silicone-spatula-for-non-stick-pans",
+      "title": "One silicone spatula for non-stick pans",
       "category": "kitchen",
       "tier": "t299",
       "priceBand": "under200",
-      "indicativePrice": 129,
-      "priceCheckedOn": "2026-11-29",
-      "authorRating": 3.5,
+      "indicativePrice": 149,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
       "verdict": "Only if...",
-      "summary": "A single silicone spatula protects non-stick pans and handles almost every everyday stir and flip.",
-      "body": "If most of your cooking happens on a non-stick pan, metal spoons are slowly ruining it. One heat-resistant silicone spatula solves that, and it is the only tool you will reach for most days.\n\nIt scrapes the last of the dal from the pan, flips a dosa if you are patient, and folds an omelette without tearing it. It washes clean in seconds and does not hold on to turmeric stains as badly as wood.\n\nCheck two things on the listing: a stated heat limit of at least 200 degrees, and a one-piece design, because handles that join the head with glue tend to come apart.\n\n**Who should skip it:** anyone who cooks mainly in iron or steel. On those pans a steel spatula works better and lasts longer, so this pick is only worth it for non-stick.\n\n_Placeholder text: replace before launch._",
+      "summary": "A heat-resistant silicone spatula is worth it only if you cook in non-stick pans.",
+      "body": "A silicone spatula is useful in one situation: cooking in a non-stick pan, where a steel spoon scratches the coating and shortens the pan's life. If that is your kitchen, this is a small, sensible buy.\n\nThis one has a steel core inside the silicone, so it does not bend when you scrape a thick batter, and the listing rates it to 240°C. That is enough for eggs, dosa and stir-frying, and for scraping the last of a sauce out of a pan or bowl.\n\nSilicone has limits. It is too soft for flipping heavy food, and a turmeric stain may never fully wash out. Keep it away from an open flame. Heat resistance is about touching hot pans, not resting on a burner.\n\n**Who should skip it:** anyone who cooks mainly in steel or cast iron. The steel spatula you already own does the job better there.",
       "pros": [
-        "Safe on non-stick",
-        "Easy to wash"
+        "Will not scratch non-stick coating",
+        "Steel core does not bend",
+        "Rated to 240°C"
       ],
       "cons": [
-        "Little use on steel or iron pans"
+        "Too soft for heavy flipping",
+        "Stains from turmeric"
       ],
       "bestFor": [
-        "Non-stick cookware"
+        "Non-stick pans",
+        "Small kitchens"
       ],
       "skipIf": [
-        "You cook in iron or steel"
+        "You cook in steel or cast iron"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B07NDR5MNB",
       "affiliateTag": "",
-      "publishedAt": "2026-11-29",
-      "updatedAt": "2026-11-29",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": false
     },
     {
       "id": "p-0005",
-      "slug": "braided-usb-c-cable",
+      "slug": "a-braided-usb-c-cable-from-a-known-brand",
       "title": "A braided USB-C cable from a known brand",
       "category": "tech",
       "tier": "t299",
-      "priceBand": "200to299",
-      "indicativePrice": 279,
-      "priceCheckedOn": "2026-11-28",
-      "authorRating": 4.5,
+      "priceBand": "under200",
+      "indicativePrice": 170,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
       "verdict": "Worth it",
-      "summary": "A known-brand braided USB-C cable states its wattage and outlasts three no-name ones.",
-      "body": "The most common thing people regret buying is a no-name charging cable. It works for a few weeks, then charges slowly, then stops. Spending a little more on a cable from a brand that states its specs fixes that.\n\nLook for three things on the listing: the wattage it supports, the data speed, and a warranty period. A braided jacket helps at the stress points near the plug, which is where cables usually fail.\n\nOne metre is the right length for a bag; two metres helps if your socket is far from the bed. Buy the length you need rather than the longest one.\n\n**Who should skip it:** anyone whose phone came with a good cable that still works. Keep using it. This pick is for replacing a cable that has already failed.\n\n_Placeholder text: replace before launch._",
+      "summary": "A 1.5 metre braided cable from a known brand outlasts three unbranded ones.",
+      "body": "Charging cables are where a little extra money goes furthest. Unbranded cables fail at the neck, charge slowly or stop working within weeks. This Ambrane cable costs about the same as two of those and is far more likely to last.\n\nIt is USB-A on one end and USB-C on the other, 1.5 metres long, with a braided outer layer. Ambrane lists 3A charging and support for Quick Charge 2.0 and 3.0, and makes it at its own facility in Haryana. There is a six-month warranty, which is more than most cables at this price put in writing.\n\nThe 1.5 metre length matters more than it sounds. It reaches from a wall socket to the bed in most hostel rooms, which a 1 metre cable often does not.\n\nCheck your charger first. If your phone came with a USB-C charger, this cable's USB-A plug will not fit it.\n\n**Who should skip it:** anyone whose charger only has a USB-C port, and anyone who needs the full speed of a 65W laptop charger.",
       "pros": [
-        "Stated wattage and data speed",
-        "Braided jacket",
-        "Usually has a warranty"
+        "Braided outer layer",
+        "1.5 m reaches from socket to bed",
+        "Six-month warranty"
       ],
       "cons": [
-        "Costs more than no-name cables"
+        "USB-A plug will not fit USB-C-only chargers"
       ],
       "bestFor": [
-        "Phones",
-        "Students"
+        "Students",
+        "Bedside charging"
       ],
       "skipIf": [
-        "Your charger came with a good cable"
+        "Your charger only has a USB-C port"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B098NS6PVG",
       "affiliateTag": "",
-      "publishedAt": "2026-11-28",
-      "updatedAt": "2026-11-28",
-      "featured": true
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
     },
     {
       "id": "p-0006",
-      "slug": "pocket-notebook-set",
-      "title": "Pocket notebooks as a small, useful gift",
+      "slug": "connector-sketch-pens-as-a-gift-for-kids",
+      "title": "Connector sketch pens as a gift for kids",
       "category": "gifts",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 125,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "Twenty-five washable colours that clip together make a small gift children actually use.",
+      "body": "When you need a small gift for a child's birthday, the safest choice is something they will use up rather than something that sits in a cupboard. A set of sketch pens fits that, and Faber-Castell is a name most parents know.\n\nThere are 25 colours, the ink is washable, and each cap clips into the back of the next pen, so the set can become a chain, a shape or a stand. That small trick keeps younger children busy for longer than plain pens do. The brand lists the pens as non-toxic.\n\nWashable is the part parents care about. Ink on a school shirt usually comes out in a normal wash, which is not true of permanent markers.\n\nPair it with a plain drawing book and you have a gift that looks thoughtful and still costs well under ₹299.\n\n**Who should skip it:** older children who already draw seriously, who will want proper colour pencils or brush pens instead.",
+      "pros": [
+        "25 colours",
+        "Washable ink",
+        "Caps clip together"
+      ],
+      "cons": [
+        "Tips wear down with heavy pressing"
+      ],
+      "bestFor": [
+        "Children's birthdays",
+        "School art projects"
+      ],
+      "skipIf": [
+        "The child already draws seriously"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B00DJ5N9VK",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0007",
+      "slug": "a-large-desk-mat-for-a-shared-table",
+      "title": "A large desk mat for a shared table",
+      "category": "desk",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 239,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "An 80 cm desk mat protects a borrowed table from chai rings and scratches.",
+      "body": "In a PG or hostel the desk is often a shared table you did not choose and cannot replace. A large desk mat protects it from tea rings, pen marks and laptop scratches, and makes it feel like your own space.\n\nThis one is 80 by 30 cm, which fits a laptop and a mouse side by side, and 2 mm thick. The top is PU leather that wipes clean with a damp cloth, and the underside grips the table so it does not slide. It is reversible with a different colour on each side.\n\nIt also works as a large mouse pad, so you do not need a separate one.\n\nMeasure your desk first. Thirty centimetres deep covers the front of most desks but not all of it, so books and a monitor will still sit on the bare table.\n\n**Who should skip it:** anyone with a small study table under 80 cm wide, where the mat will hang over the edge.",
+      "pros": [
+        "Fits a laptop and mouse",
+        "Wipes clean",
+        "Reversible colours"
+      ],
+      "cons": [
+        "Only 30 cm deep"
+      ],
+      "bestFor": [
+        "Shared desks",
+        "Work-from-home setups"
+      ],
+      "skipIf": [
+        "Your table is under 80 cm wide"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0CXDN7V9N",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0008",
+      "slug": "four-spiral-notebooks-for-a-whole-semester",
+      "title": "Four spiral notebooks for a whole semester",
+      "category": "desk",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 238,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "Four 180-page spiral notebooks cover a semester of lectures for about sixty rupees each.",
+      "body": "Most students buy notebooks one at a time from the shop near college and pay more each time. A pack of four from a brand you already know covers a semester in one order.\n\nEach Classmate Pulse notebook has 180 single-line pages, a spiral binding and a soft cover, at 24 by 18 cm. The spiral matters: the notebook folds flat on a small lecture desk and opens fully, so you can write on both sides without fighting the spine. Classmate says the paper is elemental chlorine free.\n\nThe size is the common college size, so it fits a backpack sleeve and does not feel cramped for diagrams. One notebook per subject is the simple system.\n\nCover designs change with stock, so do not count on a particular pattern.\n\n**Who should skip it:** anyone who writes with a fountain pen, which may show through the pages, and anyone who has moved to taking notes on a tablet.",
+      "pros": [
+        "Spiral folds flat",
+        "180 pages each",
+        "Familiar brand"
+      ],
+      "cons": [
+        "Cover designs vary",
+        "Soft cover bends in a bag"
+      ],
+      "bestFor": [
+        "College students",
+        "Coaching classes"
+      ],
+      "skipIf": [
+        "You take notes on a tablet"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B099S26HWG",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0009",
+      "slug": "a-refillable-roller-pen-as-a-small-gift",
+      "title": "A refillable roller pen as a small gift",
+      "category": "gifts",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 174,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "Two Pilot V7 pens with four spare cartridges make a small gift that lasts months.",
+      "body": "A good pen is one of the few small gifts that gets used every day, and this set comes with spares so it does not run out after a week.\n\nThe Pilot V7 is a roller ball pen with liquid ink and a 0.7 mm tip, which writes darker and smoother than an ordinary ball pen. This pack has two blue pens and four cartridges. When the ink runs out you push in a new cartridge instead of throwing the pen away.\n\nIt suits people who write a lot: students before exams, someone starting a first job, a teacher.\n\nLiquid ink has one catch. It can bleed through very thin paper, and it can smudge if a left-handed writer drags a hand over fresh lines.\n\n**Who should skip it:** left-handed writers who smudge easily, and anyone who mainly writes on thin paper.",
+      "pros": [
+        "Smooth, dark lines",
+        "Four refill cartridges",
+        "Less waste than disposable pens"
+      ],
+      "cons": [
+        "Can bleed on thin paper",
+        "May smudge for left-handed writers"
+      ],
+      "bestFor": [
+        "Students before exams",
+        "First-job gifts"
+      ],
+      "skipIf": [
+        "You are left-handed and smudge easily"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0108IP9E0",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0010",
+      "slug": "a-metal-phone-stand-for-video-calls",
+      "title": "A metal phone stand for video calls",
+      "category": "tech",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 197,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A metal phone stand puts calls and recipes at eye level instead of flat on the table.",
+      "body": "Propping a phone against a water bottle works until the bottle moves. A proper stand holds the phone steady for video calls, online classes, recipes in the kitchen or a second screen next to the laptop.\n\nThis Ambrane stand is metal, and the height adjusts from about 12.5 to 16.4 cm, with a hinge for the viewing angle. Anti-skid pads underneath stop it sliding and protect the desk. It holds the phone upright or sideways.\n\nRaising the phone even a few centimetres helps on video calls, because the camera stops pointing at your chin.\n\nMetal makes it heavier than plastic stands, which is good on a desk but less handy in a bag. Large phones in thick cases sit close to the front lip, so check yours fits once it arrives.\n\n**Who should skip it:** anyone who needs a stand for travel, where a folding plastic one is lighter.",
+      "pros": [
+        "Metal body stays steady",
+        "Adjustable height and angle",
+        "Anti-skid base"
+      ],
+      "cons": [
+        "Heavier than plastic stands"
+      ],
+      "bestFor": [
+        "Online classes",
+        "Video calls"
+      ],
+      "skipIf": [
+        "You need a stand for travel"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B09ZPL5VYM",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0011",
+      "slug": "a-wipe-clean-toiletry-pouch-for-trips-home",
+      "title": "A wipe-clean toiletry pouch for trips home",
+      "category": "travel",
       "tier": "t299",
       "priceBand": "200to299",
       "indicativePrice": 229,
-      "priceCheckedOn": "2026-11-27",
-      "authorRating": 4,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
       "verdict": "Decent",
-      "summary": "Pocket notebooks make a safe Secret Santa gift that people actually carry and use.",
-      "body": "Small gifts are hard because most of them end up in a drawer. A set of pocket notebooks is one of the few that people actually use: for lists, phone numbers, notes in a meeting or a quick sketch.\n\nPick plain or dotted pages over lined ones; they suit more uses. A soft cover bends with a back pocket, a hard cover survives a bag. Three in a set means the person can give one away, which is part of the charm.\n\nAdd a decent pen and it looks like more thought went into it than the price suggests.\n\nIt is not a very personal gift, and that is the point: it works for a colleague you do not know well.\n\n**Who should skip it:** anyone buying for a person who never writes by hand. For them, pick something from the desk or kitchen sections instead.\n\n_Placeholder text: replace before launch._",
+      "summary": "One wipe-clean pouch keeps a leaking shampoo bottle away from your clothes on the bus.",
+      "body": "Anyone who travels home on an overnight bus has opened a bag to find shampoo on a shirt. A separate toiletry pouch keeps the liquids in one place, so the rest of the bag stays dry.\n\nThis Lifelong pouch is vegan leather, which the brand describes as water-resistant and easy to wipe clean, with compartments for a razor, toothbrush, creams and small bottles. It is compact enough to go into a backpack.\n\nIt is a decent, plain pouch rather than a remarkable one. Water-resistant is not waterproof, so a bottle that empties completely will still soak through in the end. Close the caps tightly and put the worst offenders in a small zip bag inside the pouch.\n\nAt home it also keeps your grooming things together in a shared bathroom.\n\n**Who should skip it:** anyone who already carries toiletries in a zip bag and is happy with it.",
       "pros": [
-        "Useful every day",
-        "Easy to wrap"
+        "Wipe-clean outside",
+        "Compartments keep things apart",
+        "Fits in a backpack"
       ],
       "cons": [
-        "Not very personal"
+        "Water-resistant, not waterproof"
       ],
       "bestFor": [
-        "Secret Santa",
-        "Return gifts"
+        "Trips home",
+        "Shared bathrooms"
       ],
       "skipIf": [
-        "The person never writes by hand"
+        "A zip bag already does the job for you"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B0F2237QFM",
       "affiliateTag": "",
-      "publishedAt": "2026-11-27",
-      "updatedAt": "2026-11-27",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0012",
+      "slug": "two-9w-led-bulbs-for-a-dim-room",
+      "title": "Two 9W LED bulbs for a dim room",
+      "category": "home",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 149,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "Two Philips 9W LED bulbs make a dim rented room brighter for under ₹150.",
+      "body": "Rented rooms often come with one tired bulb that makes the whole room feel dim. Replacing it is the smallest change that makes a room feel better, and this pack gives you two.\n\nThese are Philips 9W LED bulbs in cool day white with the common B22 push-and-twist base, which most Indian ceiling and wall holders use. Philips lists a one-year warranty and a rated life of 10,000 hours, which is years of normal evening use. A 9W LED replaces an old 15W CFL and uses less power.\n\nCool day white is bright and good for study. If you want a warmer, yellow light for a bedroom, Philips sells the same bulb in warm white.\n\nCheck the old bulb's base before you order. Some newer fittings use a screw base, and a B22 bulb will not fit.\n\n**Who should skip it:** rooms with screw-type holders, and anyone whose landlord already fitted LED bulbs.",
+      "pros": [
+        "Common B22 base",
+        "One-year warranty",
+        "Bright enough for study"
+      ],
+      "cons": [
+        "Cool white can feel harsh at night"
+      ],
+      "bestFor": [
+        "Rented rooms",
+        "Study corners"
+      ],
+      "skipIf": [
+        "Your holders take screw-type bulbs"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B016W0ZPVU",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0013",
+      "slug": "a-small-sharp-knife-for-daily-chopping",
+      "title": "A small sharp knife for daily chopping",
+      "category": "kitchen",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 123,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A 7 cm Tramontina paring knife handles most daily chopping in a small kitchen.",
+      "body": "Many small kitchens run on one blunt knife that came with the flat. A sharp small knife makes chopping onions, tomatoes and chillies faster and also safer, because a sharp blade does not slip off the skin of a tomato.\n\nThis Tramontina paring knife has a 7 cm stainless steel blade and a black handle. At this size it is right for peeling, cutting vegetables on a small board and slicing fruit, which covers most daily cooking for one or two people.\n\nIt is not a knife for everything. A pumpkin, a big melon or a whole cabbage needs a longer chef's knife. Keep this one for small work.\n\nWash and dry it by hand rather than leaving it in a wet sink, and keep it in its own slot so the edge stays sharp longer.\n\n**Who should skip it:** anyone who cooks for a big family and needs a longer chef's knife as the main tool.",
+      "pros": [
+        "Sharp small blade",
+        "Light and easy to control",
+        "Known kitchenware brand"
+      ],
+      "cons": [
+        "Too short for large vegetables"
+      ],
+      "bestFor": [
+        "Cooking for one or two",
+        "First kitchens"
+      ],
+      "skipIf": [
+        "You cook for a big family"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0789M4BMY",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0014",
+      "slug": "a-two-tier-steel-tiffin-with-a-locking-clip",
+      "title": "A two-tier steel tiffin with a locking clip",
+      "category": "kitchen",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 219,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "An 800 ml steel tiffin keeps dal and sabzi apart and does not stain like plastic.",
+      "body": "Plastic lunch boxes stain, hold smells and crack at the clips. A steel tiffin avoids all three, and this Neelam one is a simple two-tier design.\n\nIt holds 800 ml across two containers: rotis in one, dal or sabzi in the other. A locking clip holds the stack together, and the handles fold away so it fits in a bag. At about 11 cm across it is compact.\n\nSteel does not keep food hot by itself. Wrap the tiffin in a cloth or carry it in an insulated bag if you want a warm lunch. It cannot go in the microwave either, so it works best where lunch is eaten as it is or warmed in a separate dish.\n\nThe listing says leak-proof, but keep thin dal in the lower tier and the tiffin upright in the bag to be safe.\n\n**Who should skip it:** anyone who needs to microwave lunch at the office, and people who want a hot meal without an insulated bag.",
+      "pros": [
+        "Steel does not stain or smell",
+        "Two separate tiers",
+        "Locking clip"
+      ],
+      "cons": [
+        "Does not keep food hot",
+        "Not microwave safe"
+      ],
+      "bestFor": [
+        "Office lunches",
+        "College days"
+      ],
+      "skipIf": [
+        "You need to microwave lunch at work"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B07N66F219",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0015",
+      "slug": "two-airtight-jars-for-rice-dal-and-snacks",
+      "title": "Two airtight jars for rice, dal and snacks",
+      "category": "kitchen",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 260,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Decent",
+      "summary": "Two clear airtight litre jars keep dal and snacks fresh and visible on a crowded shelf.",
+      "body": "Open packets of dal, poha and namkeen are how small kitchens get ants and stale food. Moving them into airtight jars fixes both problems, and you can see what is running low.\n\nThis Milton set is two 1000 ml jars in clear PET plastic, which the brand lists as BPA-free and food-grade. The lids seal airtight and the jars stack, which saves shelf space. Clear plastic means you see the level without opening anything.\n\nTwo jars is a small start. They suit a person living alone, or a hostel room with a kettle and some snacks. A family kitchen will need more.\n\nPET plastic can scratch and is not meant for hot food or oil. Use these for dry staples and wash them by hand.\n\n**Who should skip it:** anyone who already reuses glass jars from pickles and coffee, which work just as well for free.",
+      "pros": [
+        "Airtight lids",
+        "Clear, so you see what is left",
+        "Stackable"
+      ],
+      "cons": [
+        "Only two jars",
+        "Not for hot food or oil"
+      ],
+      "bestFor": [
+        "Hostel rooms",
+        "Small kitchens"
+      ],
+      "skipIf": [
+        "You already reuse glass jars"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0C7H2QRW1",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0016",
+      "slug": "a-large-nail-clipper-with-a-good-grip",
+      "title": "A large nail clipper with a good grip",
+      "category": "health",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 130,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A large stainless steel Vega clipper cuts cleanly and is easier to hold than tiny ones.",
+      "body": "Small nail clippers from travel kits tend to bend and tear nails rather than cut them. A larger clipper with a proper grip is one of those things you buy once and keep for years.\n\nThis Vega clipper is the large size, in stainless steel with an anti-slip grip. The bigger lever needs less force, which helps with thick toenails and with older family members whose grip is weaker. Vega is a common grooming brand in India.\n\nKeep it dry after use so it does not rust. Clip nails after a bath, when they are softer and less likely to split.\n\nLarge is the point here, so it does not fit a small pouch as neatly as a mini clipper. A small one for the bag and this one at home is a sensible pair.\n\n**Who should skip it:** anyone who already has a sturdy clipper at home. One good clipper is enough.",
+      "pros": [
+        "Large lever needs less force",
+        "Stainless steel",
+        "Anti-slip grip"
+      ],
+      "cons": [
+        "Bulky for a travel pouch"
+      ],
+      "bestFor": [
+        "Thick toenails",
+        "Older family members"
+      ],
+      "skipIf": [
+        "You already own a sturdy clipper"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0079Z17SS",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0017",
+      "slug": "a-rubber-hot-water-bag-for-cramps-and-aches",
+      "title": "A rubber hot water bag for cramps and aches",
+      "category": "health",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 199,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Decent",
+      "summary": "A two-litre rubber hot water bag needs no plug and helps with cramps and sore backs.",
+      "body": "A hot water bag is the simplest kind of heat pad. There is nothing to charge and nothing to plug in, which matters in a hostel room with one socket or during a power cut.\n\nThis Lumony bag is rubber, holds two litres and has a wide mouth for filling. People use one for period cramps, a stiff back after a long day at a desk, or cold feet in winter.\n\nUse water from a kettle that has stood for a minute, not water straight off the boil, and fill it about two-thirds. Push out the air before closing the cap. Keep a cloth or cover between the bag and your skin, and do not sleep with it on.\n\nIt is a decent bag, not a special one. Check the cap seal each time, and replace the bag when the rubber starts to crack.\n\n**Who should skip it:** anyone who wants steady heat for hours, which an electric heating pad gives better. See a doctor about pain that keeps coming back.",
+      "pros": [
+        "No electricity needed",
+        "Two-litre size holds heat",
+        "Wide mouth for filling"
+      ],
+      "cons": [
+        "Needs a cover to avoid burns",
+        "Rubber wears out over time"
+      ],
+      "bestFor": [
+        "Period cramps",
+        "Back stiffness"
+      ],
+      "skipIf": [
+        "You want hours of steady heat"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B079NVVYVC",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0018",
+      "slug": "damage-free-wall-clips-for-renters",
+      "title": "Damage-free wall clips for renters",
+      "category": "home",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 259,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "Twenty clear Command clips hang fairy lights and photos without nails or wall damage.",
+      "body": "Many rental agreements and hostel rules do not allow nails in the walls. Command clips are the usual answer, because the strips are designed to come off cleanly when you pull the tab.\n\nThis pack has 20 small clear clips and 24 strips, so there are spares. They are meant for light things: fairy lights for Diwali or a birthday, photos, a calendar, a cable along a wall. On smooth painted walls, tile or glass they hold well. On textured or freshly painted walls they hold poorly, and removal can lift paint.\n\nRemoval is the part that matters. Pull the strip tab slowly, straight down along the wall, not outwards. Pulling outwards is how paint comes off.\n\nWait an hour after sticking before you hang anything, and keep each clip's load light.\n\n**Who should skip it:** anyone hanging heavy frames or mirrors, which need proper hooks, and anyone with rough textured walls.",
+      "pros": [
+        "No nails or drilling",
+        "Clean removal when done right",
+        "Spare strips included"
+      ],
+      "cons": [
+        "Only for light items",
+        "Poor on textured walls"
+      ],
+      "bestFor": [
+        "Renters",
+        "Festival lights"
+      ],
+      "skipIf": [
+        "You need to hang something heavy"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0084M66QS",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0019",
+      "slug": "a-rechargeable-torch-with-a-side-light",
+      "title": "A rechargeable torch with a side light",
+      "category": "home",
+      "tier": "t299",
+      "priceBand": "200to299",
+      "indicativePrice": 206,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A rechargeable Eveready torch doubles as a room light when the power goes out.",
+      "body": "Power cuts still happen in many towns, and a phone torch drains the battery you will want later. A small rechargeable torch kept in a drawer solves that.\n\nThis Eveready Apollo DL20 has two lights: a 1W front beam for walking or finding things, and a 1.4W side panel that lights a small room for reading or eating. It has a wrist sling, a slide switch, a charging indicator and overcharge protection, so the brand says it is safe to leave charging.\n\nCheck which charging port the listing shows before you order, so you know whether one of your existing cables fits it.\n\nCharge it once a month even when you do not use it. Batteries left empty for months lose capacity.\n\n**Who should skip it:** anyone with an inverter at home, and people who need a powerful beam for outdoor use.",
+      "pros": [
+        "Front beam and side light",
+        "Overcharge protection",
+        "Wrist sling"
+      ],
+      "cons": [
+        "Beam is modest for outdoor use"
+      ],
+      "bestFor": [
+        "Power cuts",
+        "Hostel rooms"
+      ],
+      "skipIf": [
+        "Your home has an inverter"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0BDFZLTGX",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0020",
+      "slug": "a-basic-digital-thermometer-for-the-first-aid-box",
+      "title": "A basic digital thermometer for the first-aid box",
+      "category": "health",
+      "tier": "t299",
+      "priceBand": "under200",
+      "indicativePrice": 180,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A simple Beurer digital thermometer belongs in every first-aid box before anyone needs it.",
+      "body": "A thermometer is the thing you look for at 2 am when someone has a fever, and that is the wrong time to find out you do not have one. This is a plain, basic one for the first-aid box.\n\nThe Beurer FT-09 is a digital stick thermometer for oral or underarm use. It shows the last reading from memory, switches itself off, and comes with a protective case. It runs on a small LR41 button cell.\n\nBasic is fine for home use. If you mainly take a young child's temperature, a flexible-tip model is more comfortable.\n\nClean the tip with soap and water or an alcohol swab before and after use, and keep it in its case.\n\n**Who should skip it:** families with small babies, who may prefer a flexible-tip or forehead model. For any worrying fever, call a doctor rather than relying on a number.",
+      "pros": [
+        "Shows the last reading",
+        "Switches off by itself",
+        "Comes with a case"
+      ],
+      "cons": [
+        "Rigid tip"
+      ],
+      "bestFor": [
+        "First-aid boxes",
+        "Hostel rooms"
+      ],
+      "skipIf": [
+        "You need it mainly for a small baby"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0009G5BRW",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": false
     },
     {
       "id": "p-0031",
-      "slug": "foldable-laptop-stand",
+      "slug": "a-foldable-laptop-stand-for-better-posture",
       "title": "A foldable laptop stand for better posture",
       "category": "desk",
       "tier": "t999",
-      "priceBand": "500to749",
-      "indicativePrice": 649,
-      "priceCheckedOn": "2026-12-01",
-      "authorRating": 4.5,
+      "priceBand": "300to499",
+      "indicativePrice": 407,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
       "verdict": "Worth it",
-      "summary": "A foldable stand lifts the laptop screen to eye level and packs flat into a bag.",
-      "body": "Working on a laptop at a table means looking down for hours. A foldable stand raises the screen to eye level, and your neck notices the difference within a week.\n\nAluminium stands with several height steps are the ones worth buying. Plastic ones flex when you type. Check that it folds flat, so it fits in the laptop sleeve, and that it has rubber pads so the laptop does not slide.\n\nThere is a catch: once the screen is raised, typing on the laptop's own keyboard is awkward. You need a separate keyboard, and ideally a mouse. If you already have them, this is the best upgrade under ₹999.\n\nRaising the laptop also helps it stay cooler, because air can move underneath.\n\n**Who should skip it:** anyone without an external keyboard, or anyone who only uses the laptop for an hour a day.\n\n_Placeholder text: replace before launch._",
+      "summary": "Raising the laptop screen toward eye level is the simplest fix for a sore neck.",
+      "body": "Working on a laptop flat on the table means looking down for hours, and the neck and shoulders pay for it by Friday. A stand that lifts the screen closer to eye level is the most useful desk upgrade for the money.\n\nThe Portronics My Buddy K is a portable, foldable stand with adjustable height. It folds small enough to carry, and lifting the laptop off the table lets air reach the underside, which helps a laptop that runs warm.\n\nEvery stand has one catch. Once the screen is high, typing on the laptop's own keyboard becomes awkward. For more than an hour or two of work, add a separate keyboard and mouse.\n\nCheck the listing's size range against your laptop before ordering, especially for a heavy 15.6-inch gaming laptop.\n\n**Who should skip it:** anyone who uses a laptop for less than an hour a day, and anyone not willing to add a separate keyboard.",
       "pros": [
-        "Better posture",
-        "Folds flat",
-        "Helps laptop cooling"
+        "Lifts the screen toward eye level",
+        "Folds for carrying",
+        "Helps airflow under the laptop"
       ],
       "cons": [
-        "Needs a separate keyboard"
+        "Needs a separate keyboard for long sessions"
       ],
       "bestFor": [
-        "WFH desks",
-        "Students"
+        "Work from home",
+        "Long study hours"
       ],
       "skipIf": [
-        "You do not own an external keyboard"
+        "You use a laptop under an hour a day"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B00EU6TXC6",
       "affiliateTag": "",
-      "publishedAt": "2026-12-02",
-      "updatedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": true
     },
     {
       "id": "p-0032",
-      "slug": "small-electric-kettle",
-      "title": "A small electric kettle for a hostel or PG",
+      "slug": "a-steel-electric-kettle-for-a-hostel-or-pg",
+      "title": "A steel electric kettle for a hostel or PG",
       "category": "kitchen",
       "tier": "t999",
-      "priceBand": "750to999",
-      "indicativePrice": 899,
-      "priceCheckedOn": "2026-11-30",
-      "authorRating": 4,
+      "priceBand": "500to749",
+      "indicativePrice": 649,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
       "verdict": "Worth it",
-      "summary": "A small electric kettle makes tea, instant noodles and hot water in a room with no stove.",
-      "body": "In a hostel or PG without a kitchen, a small electric kettle covers more than you would expect: tea, coffee, instant noodles, oats and hot water for a cold morning.\n\nA one-litre steel kettle is the right size for one or two people. Check for automatic shut-off and boil-dry protection on the listing; both matter in a shared room where you might step out.\n\nLook for a safety certification mark in the listing photos or description. For anything that heats water, this is not optional.\n\nDescale it once a month with a little vinegar and water if your area has hard water, and it will last for years.\n\n**Who should skip it:** anyone whose hostel bans appliances in rooms. Ask first; a confiscated kettle is money lost. Skip it too if you already have a shared kitchen nearby.\n\n_Placeholder text: replace before launch._",
+      "summary": "A 1.5 litre Prestige kettle with a steel lid boils water for chai, noodles and oats.",
+      "body": "In a hostel or PG without a kitchen, an electric kettle is the one appliance that earns its place: chai, coffee, instant noodles, oats, and hot water for a hot water bag. Check your hostel rules first, as some do not allow appliances.\n\nThe Prestige PKOSS holds 1.5 litres, runs at 1350 watts and has a stainless steel body and lid, so boiling water does not sit against plastic. It switches off by itself when the water boils, and the handle and lid stay cool to touch. The wide mouth makes it easier to clean.\n\nUse it for water only. Cooking noodles or milk inside an electric kettle leaves residue on the element and shortens its life. Boil the water, then pour it into a bowl.\n\nIf your water is hard you will see a white crust inside. Descale it every few weeks with a little vinegar and water.\n\n**Who should skip it:** anyone whose hostel bans heating appliances, and people who already have a gas stove and a pan.",
       "pros": [
-        "Fast",
-        "Auto shut-off",
-        "Small footprint"
+        "Steel body and lid",
+        "Switches off by itself",
+        "Cool-touch handle"
       ],
       "cons": [
-        "Some hostels do not allow them"
+        "Not for cooking milk or noodles inside",
+        "Outside gets hot"
       ],
       "bestFor": [
-        "Hostel rooms",
-        "PG"
+        "Hostels and PGs",
+        "Office pantries"
       ],
       "skipIf": [
-        "Your hostel bans appliances"
+        "Your hostel bans heating appliances"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B01MQZ7J8K",
       "affiliateTag": "",
-      "publishedAt": "2026-11-30",
-      "updatedAt": "2026-11-30",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": true
     },
     {
       "id": "p-0033",
-      "slug": "fabric-storage-organiser",
-      "title": "Fabric organisers for a small wardrobe",
+      "slug": "fabric-shirt-stackers-for-a-small-wardrobe",
+      "title": "Fabric shirt stackers for a small wardrobe",
       "category": "home",
       "tier": "t999",
-      "priceBand": "300to499",
-      "indicativePrice": 449,
-      "priceCheckedOn": "2026-11-28",
-      "authorRating": 3.5,
+      "priceBand": "750to999",
+      "indicativePrice": 759,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
       "verdict": "Decent",
-      "summary": "Fabric organisers turn one shared cupboard into neat shelves you can actually find things in.",
-      "body": "A shared wardrobe in a small room fills up fast and gets messy faster. A set of fabric organisers gives every type of thing its own box, so you can find a T-shirt without unfolding the whole shelf.\n\nMeasure the shelf depth before buying. Most sets assume deep shelves, and a box that sticks out stops the door from closing.\n\nBoxes with a stiff board in the base keep their shape. Fully soft ones sag when overfilled, so do not pack them to the top. Labels on the front help if two people share the cupboard.\n\nWhen you move, they fold flat and go in a suitcase, which makes them better value than a plastic drawer unit.\n\n**Who should skip it:** anyone with shallow shelves, or a cupboard that is already tidy. Buy them to fix a problem, not to add one more thing.\n\n_Placeholder text: replace before launch._",
+      "summary": "Four fabric stackers stop shirt piles collapsing every time you pull one out.",
+      "body": "In a small wardrobe, folded clothes end up in leaning piles that fall over each time you pull out the shirt at the bottom. Fabric stackers keep each pile in its own box, with a handle to pull it out like a drawer.\n\nThis HomeStrap set has four foldable stackers, each 40 by 25 by 25 cm, in breathable non-woven fabric with grab handles. That size fits a stack of shirts, t-shirts, jeans or kurtis on a standard wardrobe shelf.\n\nMeasure your shelves first. A shelf shallower than 40 cm or lower than 25 cm will not take them.\n\nThis is a decent tidying tool, not a magic one. Non-woven fabric is light and loses its shape if overloaded, and it does not protect against damp. Keep a silica packet or two inside during the monsoon.\n\n**Who should skip it:** anyone whose wardrobe already has drawers, and anyone with shelves shallower than 40 cm.",
       "pros": [
-        "Fold flat when you move",
-        "Makes shared space easier"
+        "Piles stay upright",
+        "Handles pull out like drawers",
+        "Folds flat when empty"
       ],
       "cons": [
-        "Soft sides sag when overfilled"
+        "Loses shape if overloaded",
+        "No protection from damp"
       ],
       "bestFor": [
-        "Shared rooms",
-        "Small wardrobes"
+        "Small wardrobes",
+        "Shared rooms"
       ],
       "skipIf": [
-        "Your shelves are shallow"
+        "Your shelves are shallower than 40 cm"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B07JMFS3YB",
       "affiliateTag": "",
-      "publishedAt": "2026-11-28",
-      "updatedAt": "2026-11-28",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": false
     },
     {
       "id": "p-0034",
-      "slug": "digital-thermometer",
-      "title": "A basic digital thermometer for the first-aid box",
-      "category": "health",
+      "slug": "a-wireless-mouse-that-lasts-a-year-per-battery",
+      "title": "A wireless mouse that lasts a year per battery",
+      "category": "tech",
       "tier": "t999",
-      "priceBand": "300to499",
-      "indicativePrice": 349,
-      "priceCheckedOn": "2026-11-26",
-      "authorRating": 4,
-      "verdict": "Only if...",
-      "summary": "A basic digital thermometer in the first-aid box answers the fever question in one minute.",
-      "body": "Every room needs a thermometer, and most people only remember that at midnight with a fever. A basic digital one is enough; you do not need an infrared model for home use.\n\nLook for a clear display, a beep when the reading is done, and a memory of the last reading. A flexible tip is more comfortable. Keep a spare battery in the first-aid box, because the small button cells can be hard to find at night.\n\nWipe the tip with a little alcohol before and after use, especially in a shared flat.\n\nThis is an Only if pick for a simple reason: if you already own one that works, you do not need another. If you do not, it is the first thing to buy for a new room.\n\n**Who should skip it:** anyone who already owns a working thermometer.\n\n_Placeholder text: replace before launch._",
+      "priceBand": "500to749",
+      "indicativePrice": 695,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A small Logitech wireless mouse makes laptop work faster and runs a year on one battery.",
+      "body": "A touchpad is fine for browsing, but for assignments, spreadsheets or design work a mouse is faster and easier on the wrist. The Logitech M235 is a small, plain wireless mouse that has been around for years.\n\nIt connects through a small USB receiver, so there is nothing to pair. Logitech states about a year of battery life, helped by an on/off switch and a sleep mode, and a three-year warranty. The shape is compact with rubber grips, small enough for a laptop bag.\n\nCompact cuts both ways. People with large hands may find it too small for a full day of work.\n\nThe receiver needs a USB-A port. Many new thin laptops only have USB-C ports, in which case you need a small adapter or a Bluetooth mouse instead.\n\n**Who should skip it:** owners of laptops with only USB-C ports, and people with large hands who work all day at a desk.",
       "pros": [
-        "Peace of mind for little money",
-        "Quick reading"
+        "About a year per battery",
+        "Three-year warranty",
+        "Small enough for a laptop bag"
       ],
       "cons": [
-        "Batteries can be hard to find"
+        "Needs a USB-A port",
+        "Small for large hands"
       ],
       "bestFor": [
-        "First job",
-        "Hostel rooms"
+        "Students with laptops",
+        "Work from home"
       ],
       "skipIf": [
-        "You already own one"
+        "Your laptop has only USB-C ports"
       ],
       "images": [],
-      "amazonUrl": "",
+      "amazonUrl": "https://www.amazon.in/dp/B004IO5BMQ",
       "affiliateTag": "",
-      "publishedAt": "2026-11-26",
-      "updatedAt": "2026-11-26",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0035",
+      "slug": "an-insulated-steel-bottle-for-long-days",
+      "title": "An insulated steel bottle for long days",
+      "category": "travel",
+      "tier": "t999",
+      "priceBand": "750to999",
+      "indicativePrice": 899,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A one-litre Milton Thermosteel bottle keeps water cold through a long hot afternoon.",
+      "body": "If your day means a long commute, a site visit or classes in a hot building, an insulated bottle is a real step up from a plain one. Cold water at 4 pm in May is the whole point.\n\nThe Milton Flip Lid 1000 holds a litre and has double walls with a vacuum between them. Milton states up to 24 hours hot or cold, SS304 stainless steel inside and out, a leak-proof lid, ISI certification and a one-year warranty. Insulation also means the outside does not sweat, so it can sit in a bag next to a laptop.\n\nVacuum bottles are heavier than plain ones, and a hard drop can dent the outer wall and break the vacuum, after which it stops insulating. Treat it a little more carefully than a single-wall bottle.\n\nClean the flip lid's seal regularly, as that is where smells start.\n\n**Who should skip it:** anyone who refills from a cooler all day anyway. The plain steel bottle in the Under ₹299 section does that job.",
+      "pros": [
+        "Keeps water cold for hours",
+        "Does not sweat in the bag",
+        "Leak-proof lid"
+      ],
+      "cons": [
+        "Heavier than a plain bottle",
+        "A hard drop can end the insulation"
+      ],
+      "bestFor": [
+        "Long commutes",
+        "Hot summers"
+      ],
+      "skipIf": [
+        "You refill from a cooler all day"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B00MIYM0VS",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0036",
+      "slug": "a-slim-10-000-mah-power-bank-from-portronics",
+      "title": "A slim 10,000 mAh power bank from Portronics",
+      "category": "tech",
+      "tier": "t999",
+      "priceBand": "750to999",
+      "indicativePrice": 880,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Decent",
+      "summary": "A slim 10,000 mAh power bank covers one or two phone charges on a long day.",
+      "body": "A power bank is useful for long journeys, festival days and days when the hostel socket is taken. A 10,000 mAh unit is the sensible size: enough for one or two phone charges, and still slim enough for a pocket.\n\nThe Portronics Luxcell B 10K is a slim 10,000 mAh power bank with up to 22.5W output, so a phone that supports fast charging will charge faster than from an old 10W charger.\n\nReal capacity is always lower than the number on the box, because some energy is lost converting the battery voltage. Expect around one and a half full charges for a typical phone, not three. A power bank under ₹999 that claims 20,000 mAh or more in a tiny body deserves suspicion; see the Skip List.\n\nCheck which ports it has against your cables before ordering.\n\n**Who should skip it:** anyone whose phone already lasts a full day, and people who need to charge a laptop, which needs a much bigger unit.",
+      "pros": [
+        "Slim enough for a pocket",
+        "Up to 22.5W output",
+        "Known brand"
+      ],
+      "cons": [
+        "Real capacity is about one and a half phone charges"
+      ],
+      "bestFor": [
+        "Long journeys",
+        "Festival days"
+      ],
+      "skipIf": [
+        "Your phone lasts all day already"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0CQK537RQ",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0037",
+      "slug": "a-slim-led-desk-lamp-for-night-study",
+      "title": "A slim LED desk lamp for night study",
+      "category": "desk",
+      "tier": "t999",
+      "priceBand": "750to999",
+      "indicativePrice": 835,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Decent",
+      "summary": "A 5W Philips desk lamp lights the page without lighting up a roommate's side.",
+      "body": "Studying at night with the room light on keeps a roommate awake. A desk lamp lights only your table, and an LED one uses very little power.\n\nThe Philips Air is a minimal LED desk lamp: 5 watts and 20 LEDs giving about 250 lumens, in cool daylight. It plugs into the wall, so there is no battery to run down, and the slim design takes little space on a small desk.\n\nCool daylight is crisp and good for reading and writing, but some people find it harsh late at night. 250 lumens is enough for a book or notebook under the lamp, not for lighting a whole room.\n\nBecause it runs on mains power, it will not help during a power cut. If cuts are common where you live, a rechargeable lamp is the better choice.\n\n**Who should skip it:** anyone in an area with frequent power cuts, and people who prefer warm yellow light in the evening.",
+      "pros": [
+        "Lights only your desk",
+        "Low power use",
+        "Slim design"
+      ],
+      "cons": [
+        "Cool light only",
+        "No battery for power cuts"
+      ],
+      "bestFor": [
+        "Shared rooms",
+        "Night study"
+      ],
+      "skipIf": [
+        "Power cuts are common where you live"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B016VYAWA6",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0038",
+      "slug": "a-surge-protected-extension-board-for-a-hostel-desk",
+      "title": "A surge-protected extension board for a hostel desk",
+      "category": "home",
+      "tier": "t999",
+      "priceBand": "300to499",
+      "indicativePrice": 484,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A Havells 4-way board with surge protection is safer than a loose multi-plug.",
+      "body": "Hostel rooms and PGs rarely have enough sockets in the right place, and the usual fix is a loose multi-plug adapter hanging out of the wall. A proper extension board on a cable is safer and tidier.\n\nThis Havells board has four sockets, a 1.5 metre heavy-duty cable, a glass fuse, and surge and spike protection, and it is ISI certified. Havells rates it for up to 1440 watts at 6A, which suits a laptop, phone chargers, a lamp and a router.\n\nThat rating is also the limit. Do not plug a kettle, iron, heater or hair dryer into it. Those draw more than a 6A board should carry and belong in a proper wall socket.\n\nKeep the board on the desk or a shelf, not on the floor where water and feet reach it.\n\n**Who should skip it:** anyone who wants to run a heater or kettle from an extension board, which this one is not built for.",
+      "pros": [
+        "Surge and spike protection",
+        "ISI certified",
+        "1.5 m heavy-duty cable"
+      ],
+      "cons": [
+        "Not for heaters or kettles",
+        "Only four sockets"
+      ],
+      "bestFor": [
+        "Hostel desks",
+        "Home offices"
+      ],
+      "skipIf": [
+        "You need to run a heater or kettle"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B00J1YQWC6",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0039",
+      "slug": "a-digital-kitchen-scale-for-measured-cooking",
+      "title": "A digital kitchen scale for measured cooking",
+      "category": "kitchen",
+      "tier": "t999",
+      "priceBand": "500to749",
+      "indicativePrice": 599,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Only if...",
+      "summary": "A kitchen scale is worth buying only if you bake or track what you eat.",
+      "body": "Most Indian home cooking works by eye, and a scale adds little to dal or sabzi. A kitchen scale earns its place in two situations: baking, where recipes need exact grams, and tracking portions for a diet plan.\n\nIf either is you, the HealthSense KS 25 is a straightforward choice. It weighs from 5 grams to 6 kg on a stainless steel platform, switches between grams, millilitres, ounces and pounds, and has a tare button, so you can put a bowl on it and weigh only what goes in. The listing says batteries are included.\n\nThe 5 gram minimum matters. It is fine for flour and sugar but not precise enough for a teaspoon of yeast or baking powder. Use measuring spoons for those.\n\nKeep it dry, and do not lean on the platform when it is switched off.\n\n**Who should skip it:** anyone who does not bake or count portions. Your hands and a katori already do the job.",
+      "pros": [
+        "Weighs 5 g to 6 kg",
+        "Tare button",
+        "Steel platform wipes clean"
+      ],
+      "cons": [
+        "Not precise below 5 g"
+      ],
+      "bestFor": [
+        "Home bakers",
+        "Portion tracking"
+      ],
+      "skipIf": [
+        "You do not bake or track portions"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0G58N979V",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "featured": false
+    },
+    {
+      "id": "p-0040",
+      "slug": "a-philips-beard-trimmer-with-rounded-blade-tips",
+      "title": "A Philips beard trimmer with rounded blade tips",
+      "category": "health",
+      "tier": "t999",
+      "priceBand": "750to999",
+      "indicativePrice": 904,
+      "priceCheckedOn": "2026-12-03",
+      "authorRating": 0.0,
+      "verdict": "Worth it",
+      "summary": "A USB-charged Philips trimmer keeps a beard tidy between barber visits.",
+      "body": "A trimmer at home stretches the time between barber visits and keeps a beard or stubble even through the week. For most people a simple, reliable one is all that is needed.\n\nThis Philips trimmer, model BT1244, has self-sharpening blades with rounded tips to reduce scratches, a skin-protect comb, about 30 minutes of running time per charge, and USB charging. It needs no oil, and Philips lists a two-year warranty.\n\nThirty minutes covers several trims, so one charge lasts a week or two for most beards. USB charging means one less adapter in the bag when you travel.\n\nIt is a beard trimmer, not a hair clipper. For cutting the hair on your head at home you need a different tool with longer combs.\n\nBrush the blades clean after each use. Hair packed into the blades is what makes a trimmer pull.\n\n**Who should skip it:** anyone who keeps a clean-shaven face with a razor, and anyone looking for a hair clipper.",
+      "pros": [
+        "Rounded blade tips",
+        "USB charging",
+        "Two-year warranty"
+      ],
+      "cons": [
+        "About 30 minutes per charge",
+        "Not for head hair"
+      ],
+      "bestFor": [
+        "Beard upkeep",
+        "Travel"
+      ],
+      "skipIf": [
+        "You shave clean with a razor"
+      ],
+      "images": [],
+      "amazonUrl": "https://www.amazon.in/dp/B0GSQQNKQC",
+      "affiliateTag": "",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
       "featured": false
     }
   ],
@@ -413,49 +1135,81 @@
       "id": "g-0001",
       "slug": "hostel-essentials",
       "title": "Hostel room essentials under ₹299",
-      "intro": "Moving into a hostel or PG? These are the small things that make the first month easier, each under ₹299.\n\n_Placeholder text. Replace before launch._",
+      "intro": "Moving into a hostel or PG? These are the small things that make the first month easier, each under ₹299. None of them needs the landlord's permission, and all of them fit in one backpack.\n\nStart with light and water: a brighter bulb and a steel bottle. Then the things you only miss when you need them, like a thermometer and a torch for the first power cut.",
       "tier": "t299",
       "cover": "",
       "pickIds": [
-        "p-0001",
+        "p-0012",
         "p-0002",
         "p-0003",
-        "p-0004"
+        "p-0018",
+        "p-0019",
+        "p-0020",
+        "p-0016"
       ],
+      "publishedAt": "2026-12-03",
       "pickNotes": {
-        "p-0002": "The one thing you will use every single day.",
-        "p-0003": "For the shared bathroom and your phone screen."
-      },
-      "publishedAt": "2026-12-02"
+        "p-0012": "Swap the dim bulb on day one.",
+        "p-0019": "The first power cut always comes in the first week."
+      }
     },
     {
       "id": "g-0002",
-      "slug": "monsoon-commute-kit",
-      "title": "Monsoon commute kit",
-      "intro": "Small things that keep a rainy commute from ruining your day.\n\n_Placeholder text. Replace before launch._",
+      "slug": "study-desk-under-299",
+      "title": "A study desk that works, under ₹299 each",
+      "intro": "A good study desk is mostly small fixes: cables that stay put, a surface you can wipe, a phone at eye level for online classes, and notebooks that last the term.\n\nEvery item here is under ₹299, so you can do one fix a week.",
       "tier": "t299",
       "cover": "",
       "pickIds": [
-        "p-0002",
-        "p-0005",
-        "p-0003"
+        "p-0001",
+        "p-0007",
+        "p-0010",
+        "p-0008",
+        "p-0009",
+        "p-0005"
       ],
-      "publishedAt": "2026-11-30"
+      "publishedAt": "2026-12-03",
+      "pickNotes": {
+        "p-0007": "Do this first if the table is shared."
+      }
     },
     {
       "id": "g-0003",
-      "slug": "desk-upgrades-wfh",
-      "title": "Desk upgrades for WFH",
-      "intro": "A better work-from-home desk, one small purchase at a time. Mixes both tiers.\n\n_Placeholder text. Replace before launch._",
-      "tier": "both",
+      "slug": "first-kitchen",
+      "title": "First kitchen basics under ₹299",
+      "intro": "Setting up a first kitchen in a flat or PG? Skip the gadget sets. Five plain things cover most daily cooking for one or two people, each under ₹299.",
+      "tier": "t299",
+      "cover": "",
+      "pickIds": [
+        "p-0013",
+        "p-0004",
+        "p-0014",
+        "p-0015",
+        "p-0003"
+      ],
+      "publishedAt": "2026-12-03",
+      "pickNotes": {
+        "p-0004": "Only if your pan is non-stick."
+      }
+    },
+    {
+      "id": "g-0004",
+      "slug": "wfh-desk-upgrades",
+      "title": "Desk upgrades for work from home",
+      "intro": "A better work-from-home desk, one purchase at a time. Each of these is between ₹300 and ₹999 and fixes one problem: neck strain, a slow touchpad, poor light at night, too few sockets, or a phone that dies on calls.",
+      "tier": "t999",
       "cover": "",
       "pickIds": [
         "p-0031",
-        "p-0001",
-        "p-0005",
-        "p-0033"
+        "p-0034",
+        "p-0037",
+        "p-0038",
+        "p-0036"
       ],
-      "publishedAt": "2026-12-01"
+      "publishedAt": "2026-12-03",
+      "pickNotes": {
+        "p-0031": "Start here if your neck hurts by evening."
+      }
     }
   ],
   "skipList": [
@@ -464,59 +1218,428 @@
       "title": "₹199 'fast charging' cables from unknown brands",
       "category": "tech",
       "tier": "t299",
-      "reason": "Cables with no stated wattage, no brand and no warranty are the most common regret in this price range. Many charge slowly or stop working within weeks. Spend a little more on a cable from a brand that lists its specs.\n\n_Placeholder text. Replace before launch._",
-      "publishedAt": "2026-12-02"
+      "reason": "Cables with no brand, no stated current and no warranty are the most common regret in this price range. Many charge slowly or stop working within weeks, usually at the neck near the plug. A cable from a brand that lists its specs and a warranty costs a little more and lasts far longer.",
+      "publishedAt": "2026-12-03"
     },
     {
       "id": "s-0002",
       "title": "Plastic bottles that do not name the material",
       "category": "travel",
       "tier": "t299",
-      "reason": "If a listing does not say what the plastic is, skip it. A plain steel bottle costs about the same and lasts years.\n\n_Placeholder text. Replace before launch._",
-      "publishedAt": "2026-12-01"
+      "reason": "If a listing does not say what the plastic is, or whether it is food-grade, skip it. Bottles you refill every day and leave in a hot bag should be made of something you can name. A plain steel bottle costs about the same and lasts for years.",
+      "publishedAt": "2026-12-03"
     },
     {
       "id": "s-0003",
-      "title": "Very cheap wired earphones with no brand",
+      "title": "Wired earphones with no brand at all",
       "category": "tech",
       "tier": "t299",
-      "reason": "Sound quality is poor and the cable usually fails at the jack. Save up for a known brand's basic model instead.\n\n_Placeholder text. Replace before launch._",
-      "publishedAt": "2026-11-30"
+      "reason": "Unbranded wired earphones at the lowest prices usually sound thin and fail at the jack or the split in the cable within a few months. Save up for a known brand's basic model, which often costs only a little more and comes with a warranty.",
+      "publishedAt": "2026-12-03"
     },
     {
       "id": "s-0004",
-      "title": "Multi-tool kitchen gadgets that do ten jobs",
+      "title": "Kitchen gadgets that claim to do ten jobs",
       "category": "kitchen",
       "tier": "t299",
-      "reason": "Gadgets that promise to slice, peel, grate and open bottles tend to do every job badly. One good knife and a peeler are better buys.\n\n_Placeholder text. Replace before launch._",
-      "publishedAt": "2026-11-29"
+      "reason": "Gadgets that promise to slice, peel, grate, juice and open bottles tend to do every job badly and are hard to clean. One sharp knife and a peeler do more, take less space and last longer.",
+      "publishedAt": "2026-12-03"
     },
     {
       "id": "s-0005",
-      "title": "Power banks under ₹999 that claim huge capacity",
-      "category": "tech",
-      "tier": "t999",
-      "reason": "A very large mAh figure at a very low price is a warning sign. Real capacity is often far lower than claimed. Pick a smaller power bank from a known brand.\n\n_Placeholder text. Replace before launch._",
-      "publishedAt": "2026-12-01"
+      "title": "LED bulbs with no brand and no warranty",
+      "category": "home",
+      "tier": "t299",
+      "reason": "Very low-priced unbranded bulbs often flicker, dim within months or fail early, and a listing with no warranty gives you nothing to fall back on. A known brand's 9W bulb costs a few rupees more and states its warranty.",
+      "publishedAt": "2026-12-03"
     },
     {
       "id": "s-0006",
+      "title": "Multi-plug adapters without an ISI mark",
+      "category": "home",
+      "tier": "t299",
+      "reason": "Loose multi-plug adapters with no ISI mark are a real fire risk, especially with a kettle or heater plugged in. If you need more sockets, use a certified extension board on a cable and keep heating appliances on a wall socket.",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "s-0007",
+      "title": "Gadgets that promise to cure pain",
+      "category": "health",
+      "tier": "t299",
+      "reason": "Bands, patches and magnets that claim to cure back pain, headaches or high blood pressure have no good evidence behind them. For aches, a hot water bag and rest are honest options, and pain that keeps coming back needs a doctor.",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "s-0008",
+      "title": "Thin plastic phone stands with one hinge",
+      "category": "tech",
+      "tier": "t299",
+      "reason": "The lightest plastic stands tip over with a large phone and the single hinge loosens within weeks. A metal stand with an anti-skid base costs a little more and stays where you put it.",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "s-0009",
+      "title": "Power banks under ₹999 that claim huge capacity",
+      "category": "tech",
+      "tier": "t999",
+      "reason": "A very large mAh figure at a very low price and in a tiny body is a warning sign. Real capacity is often far lower than claimed, and poorly made cells can swell. Pick a 10,000 mAh power bank from a known brand instead.",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "s-0010",
       "title": "Appliances with no safety certification on the listing",
       "category": "kitchen",
       "tier": "t999",
-      "reason": "For anything that heats water or plugs into the wall, check that the listing shows a recognised safety certification. If it does not, skip it, however good the price.\n\n_Placeholder text. Replace before launch._",
-      "publishedAt": "2026-11-28"
+      "reason": "For anything that heats water or plugs into the wall, check that the listing shows a recognised safety certification such as ISI. If it does not, skip it, however good the price looks.",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "s-0011",
+      "title": "Budget smartwatches that claim medical readings",
+      "category": "health",
+      "tier": "t999",
+      "reason": "Watches under ₹999 that claim to measure blood pressure, blood sugar or ECG are not medical devices, and their readings can be badly wrong. Use them for steps and the time, and use a proper medical device for anything about your health.",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "s-0012",
+      "title": "Wireless earbuds with no brand and no warranty",
+      "category": "tech",
+      "tier": "t999",
+      "reason": "Unbranded earbuds often have weak batteries, drop the connection and stop charging in one ear within months. With no warranty there is no fix. A known brand's entry model is the safer use of the same money.",
+      "publishedAt": "2026-12-03"
     }
   ],
-  "dailyPicks": {
-    "date": "2026-12-02",
-    "t299": {
-      "pickId": "p-0001",
-      "note": "A five-minute fix for the cable mess behind your desk."
+  "dailyPicks": [
+    {
+      "date": "2026-12-03",
+      "t299": {
+        "pickId": "p-0001",
+        "note": "A five-minute fix for the cable mess behind your desk."
+      },
+      "t999": {
+        "pickId": "p-0031",
+        "note": "Your neck will thank you by Friday."
+      }
     },
-    "t999": {
-      "pickId": "p-0031",
-      "note": "Your neck will thank you by Friday."
+    {
+      "date": "2026-12-04",
+      "t299": {
+        "pickId": "p-0002",
+        "note": "Start the week with a bottle that will outlast the semester."
+      },
+      "t999": {
+        "pickId": "p-0032",
+        "note": "Hot chai in four minutes, no kitchen needed."
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "t299": {
+        "pickId": "p-0003",
+        "note": "One cloth, one job: the kitchen stays cleaner with less effort."
+      },
+      "t999": {
+        "pickId": "p-0033",
+        "note": "Pull out one shirt without the whole pile falling."
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "t299": {
+        "pickId": "p-0004",
+        "note": "Your non-stick pan will last longer without a steel spoon in it."
+      },
+      "t999": {
+        "pickId": "p-0034",
+        "note": "Assignments go faster without the touchpad."
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "t299": {
+        "pickId": "p-0005",
+        "note": "If your cable only works at one angle, today is the day."
+      },
+      "t999": {
+        "pickId": "p-0035",
+        "note": "Cold water at 4 pm, even on a long day out."
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "t299": {
+        "pickId": "p-0006",
+        "note": "A birthday gift that gets used up, not put away."
+      },
+      "t999": {
+        "pickId": "p-0036",
+        "note": "Long trip ahead? One more charge in your pocket."
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "t299": {
+        "pickId": "p-0007",
+        "note": "Make a borrowed table feel like your own desk."
+      },
+      "t999": {
+        "pickId": "p-0037",
+        "note": "Study late without keeping your roommate up."
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "t299": {
+        "pickId": "p-0008",
+        "note": "New term, four subjects, one order."
+      },
+      "t999": {
+        "pickId": "p-0038",
+        "note": "Retire the loose multi-plug hanging out of the wall."
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "t299": {
+        "pickId": "p-0009",
+        "note": "Exam season gift: a pen that does not skip."
+      },
+      "t999": {
+        "pickId": "p-0039",
+        "note": "Baking this weekend? Grams beat guesses."
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "t299": {
+        "pickId": "p-0010",
+        "note": "Stop holding your phone through a one-hour class."
+      },
+      "t999": {
+        "pickId": "p-0040",
+        "note": "Tidy beard, fewer barber trips."
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "t299": {
+        "pickId": "p-0011",
+        "note": "Going home this weekend? Keep the shampoo off your shirts."
+      },
+      "t999": {
+        "pickId": "p-0031",
+        "note": "Your neck will thank you by Friday."
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "t299": {
+        "pickId": "p-0012",
+        "note": "The smallest change that makes a rented room feel better."
+      },
+      "t999": {
+        "pickId": "p-0032",
+        "note": "Hot chai in four minutes, no kitchen needed."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "t299": {
+        "pickId": "p-0013",
+        "note": "A sharp knife makes ten minutes of chopping take five."
+      },
+      "t999": {
+        "pickId": "p-0033",
+        "note": "Pull out one shirt without the whole pile falling."
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "t299": {
+        "pickId": "p-0014",
+        "note": "Lunch from home, without the plastic smell."
+      },
+      "t999": {
+        "pickId": "p-0034",
+        "note": "Assignments go faster without the touchpad."
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "t299": {
+        "pickId": "p-0015",
+        "note": "Keep the ants out of the namkeen."
+      },
+      "t999": {
+        "pickId": "p-0035",
+        "note": "Cold water at 4 pm, even on a long day out."
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "t299": {
+        "pickId": "p-0016",
+        "note": "Buy it once, keep it for years."
+      },
+      "t999": {
+        "pickId": "p-0036",
+        "note": "Long trip ahead? One more charge in your pocket."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "t299": {
+        "pickId": "p-0017",
+        "note": "Cold evening, sore back: no plug needed."
+      },
+      "t999": {
+        "pickId": "p-0037",
+        "note": "Study late without keeping your roommate up."
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "t299": {
+        "pickId": "p-0018",
+        "note": "Lights up for the festival, no holes in the wall."
+      },
+      "t999": {
+        "pickId": "p-0038",
+        "note": "Retire the loose multi-plug hanging out of the wall."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "t299": {
+        "pickId": "p-0019",
+        "note": "For the next power cut, keep the phone battery for calls."
+      },
+      "t999": {
+        "pickId": "p-0039",
+        "note": "Baking this weekend? Grams beat guesses."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "t299": {
+        "pickId": "p-0020",
+        "note": "Buy it before the fever, not during it."
+      },
+      "t999": {
+        "pickId": "p-0040",
+        "note": "Tidy beard, fewer barber trips."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "t299": {
+        "pickId": "p-0001",
+        "note": "A five-minute fix for the cable mess behind your desk."
+      },
+      "t999": {
+        "pickId": "p-0031",
+        "note": "Your neck will thank you by Friday."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "t299": {
+        "pickId": "p-0002",
+        "note": "Start the week with a bottle that will outlast the semester."
+      },
+      "t999": {
+        "pickId": "p-0032",
+        "note": "Hot chai in four minutes, no kitchen needed."
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "t299": {
+        "pickId": "p-0003",
+        "note": "One cloth, one job: the kitchen stays cleaner with less effort."
+      },
+      "t999": {
+        "pickId": "p-0033",
+        "note": "Pull out one shirt without the whole pile falling."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "t299": {
+        "pickId": "p-0004",
+        "note": "Your non-stick pan will last longer without a steel spoon in it."
+      },
+      "t999": {
+        "pickId": "p-0034",
+        "note": "Assignments go faster without the touchpad."
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "t299": {
+        "pickId": "p-0005",
+        "note": "If your cable only works at one angle, today is the day."
+      },
+      "t999": {
+        "pickId": "p-0035",
+        "note": "Cold water at 4 pm, even on a long day out."
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "t299": {
+        "pickId": "p-0006",
+        "note": "A birthday gift that gets used up, not put away."
+      },
+      "t999": {
+        "pickId": "p-0036",
+        "note": "Long trip ahead? One more charge in your pocket."
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "t299": {
+        "pickId": "p-0007",
+        "note": "Make a borrowed table feel like your own desk."
+      },
+      "t999": {
+        "pickId": "p-0037",
+        "note": "Study late without keeping your roommate up."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "t299": {
+        "pickId": "p-0008",
+        "note": "New term, four subjects, one order."
+      },
+      "t999": {
+        "pickId": "p-0038",
+        "note": "Retire the loose multi-plug hanging out of the wall."
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "t299": {
+        "pickId": "p-0009",
+        "note": "Exam season gift: a pen that does not skip."
+      },
+      "t999": {
+        "pickId": "p-0039",
+        "note": "Baking this weekend? Grams beat guesses."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "t299": {
+        "pickId": "p-0010",
+        "note": "Stop holding your phone through a one-hour class."
+      },
+      "t999": {
+        "pickId": "p-0040",
+        "note": "Tidy beard, fewer barber trips."
+      }
     }
-  }
+  ]
 }
