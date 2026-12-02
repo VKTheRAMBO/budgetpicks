@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-03T02:29:34+05:30",
+  "version": 7,
+  "updatedAt": "2026-12-03T02:34:33+05:30",
   "author": {
     "name": "BudgetPicks",
     "bio": "Useful things under ₹299 and ₹999, chosen by hand, with honest notes on who should skip them.",
@@ -1233,7 +1233,7 @@
   "skipList": [
     {
       "id": "s-0001",
-      "title": "₹199 'fast charging' cables from unknown brands",
+      "title": "₹199 ‘fast charging’ cables from unknown brands",
       "category": "tech",
       "tier": "t299",
       "reason": "Cables with no brand, no stated current and no warranty are the most common regret in this price range. Many charge slowly or stop working within weeks, usually at the neck near the plug. A cable from a brand that lists its specs and a warranty costs a little more and lasts far longer.",
