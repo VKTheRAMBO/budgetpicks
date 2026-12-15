@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updatedAt": "2026-12-13T11:55:03+05:30",
+  "version": 9,
+  "updatedAt": "2026-12-15T18:56:20+05:30",
   "author": {
     "name": "BudgetPicks",
     "bio": "Useful things under ₹299 and ₹999, chosen by hand, with honest notes on who should skip them.",
@@ -51,7 +51,10 @@
       "name": "Under ₹299",
       "minPrice": 0,
       "maxPrice": 299,
-      "tagline": "Small things that punch above their price"
+      "tagline": "Small things that punch above their price",
+      "storeUrl": "https://www.amazon.in/stores/Everythingunder%E2%82%B9299/page/FB03973E-7441-435E-9E5A-078A789F67AB",
+      "storeTitle": "Browse Amazon's Under ₹299 store",
+      "storeText": "More items under ₹299, chosen by Amazon, not by us. Opens Amazon.in."
     },
     {
       "id": "t999",
