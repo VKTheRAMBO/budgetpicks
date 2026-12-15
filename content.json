@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-15T18:56:20+05:30",
+  "version": 10,
+  "updatedAt": "2026-12-15T19:30:35+05:30",
   "author": {
     "name": "BudgetPicks",
     "bio": "Useful things under ₹299 and ₹999, chosen by hand, with honest notes on who should skip them.",
@@ -52,9 +52,30 @@
       "minPrice": 0,
       "maxPrice": 299,
       "tagline": "Small things that punch above their price",
-      "storeUrl": "https://www.amazon.in/stores/Everythingunder%E2%82%B9299/page/FB03973E-7441-435E-9E5A-078A789F67AB",
-      "storeTitle": "Browse Amazon's Under ₹299 store",
-      "storeText": "More items under ₹299, chosen by Amazon, not by us. Opens Amazon.in."
+      "storeTitle": "Browse Amazon.in by price",
+      "storeText": "Amazon's own lists, chosen by Amazon, not by us. Opens Amazon.in.",
+      "stores": [
+        {
+          "url": "https://www.amazon.in/stores/Everythingunder99/page/100DF357-AC6C-4561-971D-4EA004A70599",
+          "label": "Under ₹99"
+        },
+        {
+          "url": "https://www.amazon.in/stores/Everythingunder149/page/7BC792D4-2944-4353-BBA9-0B2F23DB6BDD",
+          "label": "Under ₹149"
+        },
+        {
+          "url": "https://www.amazon.in/stores/Everythingunder199/page/EB42A1A8-1B84-4A92-8247-F4A43F0FB22A",
+          "label": "Under ₹199"
+        },
+        {
+          "url": "https://www.amazon.in/stores/Everythingunder249/page/4BEAB459-ED8E-4ED1-9620-261769B05A8E",
+          "label": "Under ₹249"
+        },
+        {
+          "url": "https://www.amazon.in/stores/Everythingunder%E2%82%B9299/page/FB03973E-7441-435E-9E5A-078A789F67AB",
+          "label": "Under ₹299"
+        }
+      ]
     },
     {
       "id": "t999",
